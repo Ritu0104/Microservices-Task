@@ -55,14 +55,20 @@ This document provides details on testing various services after running the `do
   - **Users:**  
     ```
     curl http://localhost:3003/api/users
+    <img width="341" height="185" alt="gateway-service_users" src="https://github.com/user-attachments/assets/7ec17c5b-0fb5-4168-ae90-87cf6d488daa" />
+
     ```
   - **Products:**  
     ```
     curl http://localhost:3003/api/products
+    <img width="332" height="223" alt="gateway-service_products" src="https://github.com/user-attachments/assets/79d72c7e-eda8-4edf-8061-1830539b9a8e" />
+
     ```
   - **Orders:**  
     ```
     curl http://localhost:3003/api/orders
+    <img width="332" height="149" alt="gateway-service_orders" src="https://github.com/user-attachments/assets/125a0a6b-b9c8-44d5-8d8e-4cfab159eabd" />
+
     ```
 
 ---
@@ -71,6 +77,9 @@ This document provides details on testing various services after running the `do
 1. Start all services using the `docker-compose` file:
    ```
    docker-compose up
+   <img width="685" height="177" alt="docker-compose-up" src="https://github.com/user-attachments/assets/77734713-7acd-4c8c-b336-90cff6d15e38" />
+
+   
    ```
 2. Once the services are running, use the above endpoints to verify the functionality.
 
